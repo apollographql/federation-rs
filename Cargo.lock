@@ -57,9 +57,9 @@ dependencies = [
 
 [[package]]
 name = "apollo-federation"
-version = "3.0.0-preview.0"
+version = "3.0.0-preview.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "eb22f5d4c33e84b23b280b5ef1d52becb360a3a75d335de34b4d86ad9c3e5b53"
+checksum = "751bc33bcb2f07ae30777110c96903b875db8190cfff554e56c340abd9cd3308"
 dependencies = [
  "ahash",
  "apollo-compiler",
@@ -96,7 +96,7 @@ dependencies = [
 
 [[package]]
 name = "apollo-federation-types"
-version = "0.18.0-rc.1"
+version = "0.18.0-rc.2"
 dependencies = [
  "apollo-compiler",
  "apollo-federation",

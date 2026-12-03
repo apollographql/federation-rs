@@ -6,4 +6,4 @@ resolver = "2"
 apollo-compiler = "2.0.0-beta.1"
 # apollo-federation does not adhere to SemVer and should be exactly pinned so that
 # consumers of this crate don't end up incidentally updating with breaking changes
-apollo-federation = "=3.0.0-preview.0"
+apollo-federation = "=3.0.0-preview.1"
