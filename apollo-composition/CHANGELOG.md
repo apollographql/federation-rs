@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.11
+
+- Update `apollo-federation` dependency to v2.16.7 (from v2.16.6)
+
 ## 0.5.10
 
 - Update `apollo-federation` dependency to v2.16.6 (from v2.16.5)
